@@ -1,0 +1,12 @@
+[submodule "magangers"]
+	path = magangers
+	url = https://github.com/StealthWoosh/magangers.git
+[submodule "peserta_magan_aktif"]
+	path = peserta_magan_aktif
+	url = https://github.com/Huove/peserta_magan_aktif.git
+[submodule "pendaftar_magang"]
+	path = pendaftar_magang
+	url = https://github.com/adan-appdev/pendaftar_magang.git
+[submodule "admin_magang"]
+	path = admin_magang
+	url = https://github.com/chairinnissa31/admin_magang.git
